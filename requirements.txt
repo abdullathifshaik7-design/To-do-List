@@ -1,0 +1,2 @@
+# Tkinter ships with standard Python installation.
+# This project uses only Python standard library modules.
